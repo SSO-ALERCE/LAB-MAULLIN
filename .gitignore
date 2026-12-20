@@ -1,0 +1,17 @@
+node_modules
+dist
+dev-dist
+.env
+.env.local
+.env.*.local
+*.local
+test-results
+playwright-report
+# El Excel original tiene datos internos del laboratorio: no se sube al repositorio
+*.xlsx
+!scripts/ejemplo.xlsx
+
+# Datos reales del laboratorio generados por «npm run importar» desde el Excel: no se publican.
+# (05_carga_inicial.sql se pega una sola vez en Supabase; semilla.json alimenta el modo demostración local.)
+sql/05_carga_inicial.sql
+src/api/semilla.json

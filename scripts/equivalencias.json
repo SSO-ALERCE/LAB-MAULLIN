@@ -1,0 +1,999 @@
+{
+ "_instrucciones": "Equivalencias de nombres aprobadas para importar el Excel. Clave = nombre tal como aparece en la hoja «Inventario actual». Si cambia algo aquí, vuelva a ejecutar: npm run importar -- ruta/al/Excel.xlsx",
+ "categorias": [
+  "Tubos y toma de muestra",
+  "Reactivos bioquímica",
+  "Hematología",
+  "Microbiología y medios de cultivo",
+  "Test rápidos / FIA",
+  "Electrolitos e ISE",
+  "Material desechable",
+  "Otros"
+ ],
+ "insumos": {
+  "ADAPTADOR VACUNET": {
+   "nombre": "ADAPTADOR VACUNET (PORTATUBO)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "ADENO RESPIRATORIO FIA": {
+   "nombre": "ADENOVIRUS RESPIRATORIO FIA",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "AGAR COLUMBIA": {
+   "nombre": "AGAR COLUMBIA",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AFAR COLUMBIA"
+  },
+  "AGAR CROMO STREPTO B": {
+   "nombre": "AGAR CROMOGÉNICO STREPTO B",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AGAR CROMO STREPO B"
+  },
+  "AGAR CROMO UTI": {
+   "nombre": "AGAR CROMOGÉNICO UTI",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AGAR CROMO UTI"
+  },
+  "AGAR MCCONKEY": {
+   "nombre": "AGAR MACCONKEY",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AGAR MCCONCKEY"
+  },
+  "AGAR MUELLER HINTON": {
+   "nombre": "AGAR MUELLER HINTON",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AGAR MUELLER HINTON"
+  },
+  "AGAR SS": {
+   "nombre": "AGAR SS (SALMONELLA-SHIGELLA)",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AGAR SS"
+  },
+  "AGAR TCBS": {
+   "nombre": "AGAR TCBS",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AGAR TCBS"
+  },
+  "AGAR XLD": {
+   "nombre": "AGAR XLD",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "AGAR XLD"
+  },
+  "AGUJA 21G 1/2": {
+   "nombre": "AGUJA CON VISOR 21G X 1 1/2",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "AGUJA CON VISOR 21 G X 1 1/2"
+  },
+  "AGUJA CON VISOR": {
+   "nombre": "AGUJA CON VISOR 21G X 1 1/2",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "AGUJA CON VISOR 21 G X 1 1/2"
+  },
+  "ALB": {
+   "nombre": "REACTIVO ALBÚMINA (ALB)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "ALP": {
+   "nombre": "REACTIVO FOSFATASA ALCALINA (ALP)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "ALT": {
+   "nombre": "REACTIVO ALT / GPT (ALT)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "AMY": {
+   "nombre": "REACTIVO AMILASA (AMY)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "AST": {
+   "nombre": "REACTIVO AST / GOT (AST)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "BIL-D": {
+   "nombre": "REACTIVO BILIRRUBINA DIRECTA (BIL-D)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "BIL-T": {
+   "nombre": "REACTIVO BILIRRUBINA TOTAL (BIL-T)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "CALCIO": {
+   "nombre": "REACTIVO CALCIO (CA)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "CARY BLAIR": {
+   "nombre": "MEDIO DE TRANSPORTE CARY BLAIR",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "CARY BLAIR"
+  },
+  "CK": {
+   "nombre": "REACTIVO CK TOTAL (CK)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "CK-MB": {
+   "nombre": "REACTIVO CK-MB (CK-MB)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "CLIN CHEM 2": {
+   "nombre": "CLIN CHEM 2",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "COVID-19 FIA": {
+   "nombre": "COVID-19 FIA",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "CREA": {
+   "nombre": "REACTIVO CREATININA (CREA)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "CRP": {
+   "nombre": "REACTIVO PROTEÍNA C REACTIVA (CRP)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "DETERGENTE ACIDO": {
+   "nombre": "DETERGENTE ÁCIDO (ANALIZADOR)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "DIMERO-D": {
+   "nombre": "DÍMERO D FIA",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "DIMERO- D FIA"
+  },
+  "ELECTRODO CL": {
+   "nombre": "ELECTRODO CLORO (CL-)",
+   "categoria": "Electrolitos e ISE",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "ELECTRODO K+": {
+   "nombre": "ELECTRODO POTASIO (K+)",
+   "categoria": "Electrolitos e ISE",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "ELECTRODO NA": {
+   "nombre": "ELECTRODO SODIO (NA+)",
+   "categoria": "Electrolitos e ISE",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "ELECTROFO REFERENCIA": {
+   "nombre": "ELECTRODO DE REFERENCIA",
+   "categoria": "Electrolitos e ISE",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "EPPENDORF": {
+   "nombre": "TUBO EPPENDORF",
+   "categoria": "Material desechable",
+   "unidad": "bolsa",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO EPPENDORF"
+  },
+  "ETER ETILICO 1 L": {
+   "nombre": "ÉTER ETÍLICO 1 L",
+   "categoria": "Otros",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": "ETER"
+  },
+  "FRASCO HECES": {
+   "nombre": "FRASCO HECES",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "FRASCO ORINA 120 ML": {
+   "nombre": "FRASCO ORINA 120 ML",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "FRASCO ORINA 60 ML": {
+   "nombre": "FRASCO ORINA 60 ML",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "FRASCOS ORINA 60 ML"
+  },
+  "GEL FIISOLOGICO": {
+   "nombre": "GEL FISIOLÓGICO",
+   "categoria": "Otros",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "GGT": {
+   "nombre": "REACTIVO GGT (GGT)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "GLU": {
+   "nombre": "REACTIVO GLUCOSA (GLU)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "GLUCOSA ORAL": {
+   "nombre": "GLUCOSA ORAL 75 G (PTGO)",
+   "categoria": "Otros",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "GLUCOSA LIQUIDA"
+  },
+  "H. PYLORI FIA": {
+   "nombre": "H. PYLORI FIA",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "H PYLORI FIA"
+  },
+  "HBA1C": {
+   "nombre": "REACTIVO HEMOGLOBINA GLICADA (HBA1C)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "IFOB FIA": {
+   "nombre": "SANGRE OCULTA EN DEPOSICIONES FIA (IFOB)",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "IFOB FIA"
+  },
+  "INF- A Y B FIA": {
+   "nombre": "INFLUENZA A Y B FIA",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "INFLUENZA A Y B FIA"
+  },
+  "ISE CLEANSING SOLUTION": {
+   "nombre": "SOLUCIÓN DE LIMPIEZA ISE",
+   "categoria": "Electrolitos e ISE",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "JERINGA HEPARINIZADA": {
+   "nombre": "JERINGA GASES HEPARINIZADA 1 ML",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "JERINGA GASES 1 ML"
+  },
+  "LDH": {
+   "nombre": "REACTIVO LDH (LDH)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "M-53 LEO I": {
+   "nombre": "M-53 LEO I",
+   "categoria": "Hematología",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "M-53 LEO II": {
+   "nombre": "M-53 LEO II",
+   "categoria": "Hematología",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "M-53 LYSE": {
+   "nombre": "M-53 LYSE",
+   "categoria": "Hematología",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "MALB": {
+   "nombre": "REACTIVO MICROALBÚMINA (MALB)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "MARIPOSA 23 G 3/4": {
+   "nombre": "MARIPOSA 23G X 3/4",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "MEDIO CITRATO": {
+   "nombre": "MEDIO CITRATO",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "MEDIO CITRATO"
+  },
+  "MEDIO LIA": {
+   "nombre": "MEDIO LIA",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "MEDIO LIA"
+  },
+  "MEDIO MIO": {
+   "nombre": "MEDIO MIO",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "MEDIO MIO"
+  },
+  "MEDIO O/F": {
+   "nombre": "MEDIO O/F (OXIDACIÓN-FERMENTACIÓN)",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "MEDIO TSI": {
+   "nombre": "MEDIO TSI",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "paquete",
+   "requiere_frio": true,
+   "precio_hoja": "MEDIO TSI"
+  },
+  "MULTISENSIDISCOS ENTEROBACTERIAS": {
+   "nombre": "MULTISENSIDISCOS ENTEROBACTERIAS",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "caja",
+   "requiere_frio": true,
+   "precio_hoja": "MULTISENSIDISCOS"
+  },
+  "MULTISENSIDISCOS STAPHYLOCOCCUS": {
+   "nombre": "MULTISENSIDISCOS STAPHYLOCOCCUS",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "caja",
+   "requiere_frio": true,
+   "precio_hoja": "MULTISENSIDISCOS"
+  },
+  "NA SOLUTION": {
+   "nombre": "SOLUCIÓN NA (ISE)",
+   "categoria": "Electrolitos e ISE",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "NT-PRO BNP FIA": {
+   "nombre": "NT-PROBNP FIA",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "NT- PRO BNP FIA"
+  },
+  "P": {
+   "nombre": "REACTIVO FÓSFORO (P)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "PACK ELP": {
+   "nombre": "PACK REACTIVOS ELECTROLITOS (ELP)",
+   "categoria": "Electrolitos e ISE",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "PCT FIA": {
+   "nombre": "PROCALCITONINA FIA (PCT)",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "PCT FIA"
+  },
+  "PEDIATRICO LILA": {
+   "nombre": "TUBO PEDIÁTRICO LILA (EDTA)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "PROBLE CLEANSER": {
+   "nombre": "PROBE CLEANSER (LIMPIADOR DE SONDA)",
+   "categoria": "Hematología",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "PUNTA AMARILLA C/C": {
+   "nombre": "PUNTA PIPETA AMARILLA CON CORONA",
+   "categoria": "Material desechable",
+   "unidad": "bolsa",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "PUNTA AMARILLA S/C": {
+   "nombre": "PUNTA PIPETA AMARILLA SIN CORONA",
+   "categoria": "Material desechable",
+   "unidad": "bolsa",
+   "requiere_frio": false,
+   "precio_hoja": "PUNTA AMARILLA SIN CORONA"
+  },
+  "PUNTA AZUL C/C": {
+   "nombre": "PUNTA PIPETA AZUL CON CORONA",
+   "categoria": "Material desechable",
+   "unidad": "bolsa",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "PUNTA AZUL S/C": {
+   "nombre": "PUNTA PIPETA AZUL SIN CORONA",
+   "categoria": "Material desechable",
+   "unidad": "bolsa",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "SCALP VEIN SET": {
+   "nombre": "SCALP VEIN SET (MARIPOSA)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "SOLUCION PAF 1 L": {
+   "nombre": "SOLUCIÓN PAF 1 L",
+   "categoria": "Otros",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": "PAF"
+  },
+  "STUART": {
+   "nombre": "MEDIO DE TRANSPORTE STUART",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "STUART"
+  },
+  "TC": {
+   "nombre": "REACTIVO COLESTEROL TOTAL (TC)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "TEST DE EMBARAZO": {
+   "nombre": "TEST RÁPIDO EMBARAZO (HCG)",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "TEST EMBARAZO"
+  },
+  "TEST RAPIDO H. PYLORI": {
+   "nombre": "TEST RÁPIDO H. PYLORI",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "TEST RAPIDO H. PYLORI"
+  },
+  "TEST RAPIDO MULTIDROGAS": {
+   "nombre": "TEST RÁPIDO MULTIDROGAS",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "TEST RAPIDO MULTIDROGAS"
+  },
+  "TEST RAPIDO RESPIRATORIO": {
+   "nombre": "TEST RÁPIDO PANEL VIRAL RESPIRATORIO",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "TEST RAPIDO PANEL VIRAL"
+  },
+  "TEST RAPIDO ROTAVIRUS": {
+   "nombre": "TEST RÁPIDO ADENO/ROTAVIRUS",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "TEST RAPIDO ADENO/ROTA"
+  },
+  "TG": {
+   "nombre": "REACTIVO TRIGLICÉRIDOS (TG)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "TIRAS ORINAS": {
+   "nombre": "TIRAS REACTIVAS DE ORINA",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "TP": {
+   "nombre": "REACTIVO PROTEÍNAS TOTALES (TP)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "TPUC": {
+   "nombre": "REACTIVO PROTEÍNAS EN ORINA Y LCR (TPUC)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "TUBO 15 ML TAPA VERDE": {
+   "nombre": "TUBO 15 ML TAPA VERDE",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "TUBO AGAR SABUREUD": {
+   "nombre": "AGAR SABOURAUD (TUBO)",
+   "categoria": "Microbiología y medios de cultivo",
+   "unidad": "unid.",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "TUBO AMARILLO 3.5": {
+   "nombre": "TUBO AMARILLO 3,5 ML (GEL SEPARADOR)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO AMARILLO 3.5"
+  },
+  "TUBO AMARILLO 5 ML": {
+   "nombre": "TUBO AMARILLO 5 ML (GEL SEPARADOR)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO AMARILLO 5 ML"
+  },
+  "TUBO CELESTE 2 ML": {
+   "nombre": "TUBO CELESTE 2 ML (CITRATO)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO CELESTE 2 ML"
+  },
+  "TUBO CONICO TAPA AZUL 15 ML": {
+   "nombre": "TUBO CÓNICO 15 ML TAPA AZUL",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO CONICO CON TAPA"
+  },
+  "TUBO GRIS": {
+   "nombre": "TUBO GRIS (FLUORURO)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO GRIS"
+  },
+  "TUBO LILA 2 ML": {
+   "nombre": "TUBO LILA 2 ML (EDTA)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO LILA 2 ML"
+  },
+  "TUBO LILA 3 ML": {
+   "nombre": "TUBO LILA 3 ML (EDTA)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "TUBO LILA 4 ML": {
+   "nombre": "TUBO LILA 4 ML (EDTA)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO LILA 4 ML"
+  },
+  "TUBO PEDIATRICO AMARILLO": {
+   "nombre": "TUBO PEDIÁTRICO AMARILLO (GEL SEPARADOR)",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": "TUBO PEDIATRICO AMARILLO"
+  },
+  "TUBO VIDRIO ORINA": {
+   "nombre": "TUBO DE VIDRIO PARA ORINA",
+   "categoria": "Tubos y toma de muestra",
+   "unidad": "unid.",
+   "requiere_frio": false,
+   "precio_hoja": null
+  },
+  "UA": {
+   "nombre": "REACTIVO ÁCIDO ÚRICO (UA)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "UREA": {
+   "nombre": "REACTIVO UREA (UREA)",
+   "categoria": "Reactivos bioquímica",
+   "unidad": "frasco",
+   "requiere_frio": true,
+   "precio_hoja": null
+  },
+  "VRS FIA": {
+   "nombre": "VIRUS RESPIRATORIO SINCICIAL FIA (VRS)",
+   "categoria": "Test rápidos / FIA",
+   "unidad": "caja",
+   "requiere_frio": false,
+   "precio_hoja": "VRS FIA"
+  }
+ },
+ "precios_sin_stock": [
+  {
+   "hoja": "TORULA MADERA ALGODON",
+   "nombre": "TÓRULA MADERA CON ALGODÓN",
+   "categoria": "Tubos y toma de muestra",
+   "crear": true
+  },
+  {
+   "hoja": "TUBO CONICO DE VIDRIO 10 ML",
+   "nombre": "TUBO CÓNICO DE VIDRIO 10 ML",
+   "categoria": "Tubos y toma de muestra",
+   "crear": true
+  },
+  {
+   "hoja": "PIPETA PLASTIA 3 ML",
+   "nombre": "PIPETA PLÁSTICA 3 ML",
+   "categoria": "Material desechable",
+   "crear": true
+  },
+  {
+   "hoja": "ASA INOCULACION 1UL",
+   "nombre": "ASA DE INOCULACIÓN 1 µL",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "ASA INCOULACION 10 UL",
+   "nombre": "ASA DE INOCULACIÓN 10 µL",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "FACTOR REUMATOIDE",
+   "nombre": "FACTOR REUMATOIDEO",
+   "categoria": "Test rápidos / FIA",
+   "crear": true
+  },
+  {
+   "hoja": "RPR",
+   "nombre": "RPR",
+   "categoria": "Test rápidos / FIA",
+   "crear": true
+  },
+  {
+   "hoja": "TEST RAPIDO CLOSTRIDIUM DIFFICILLE",
+   "nombre": "TEST RÁPIDO CLOSTRIDIUM DIFFICILE",
+   "categoria": "Test rápidos / FIA",
+   "crear": true
+  },
+  {
+   "hoja": "TEST RAPIDO HEMORRAGIAS OCULTAS",
+   "nombre": "TEST RÁPIDO HEMORRAGIAS OCULTAS",
+   "categoria": "Test rápidos / FIA",
+   "crear": true
+  },
+  {
+   "hoja": "CHEM 8",
+   "nombre": "CARTUCHO CHEM 8+",
+   "categoria": "Electrolitos e ISE",
+   "crear": true
+  },
+  {
+   "hoja": "CG4",
+   "nombre": "CARTUCHO CG4+",
+   "categoria": "Electrolitos e ISE",
+   "crear": true
+  },
+  {
+   "hoja": "TROPONINAS",
+   "nombre": "CARTUCHO TROPONINA I",
+   "categoria": "Test rápidos / FIA",
+   "crear": true
+  },
+  {
+   "hoja": "CONTROL TROPONINAS NV 1 O 2",
+   "nombre": "CONTROL TROPONINA NIVEL 1 / 2",
+   "categoria": "Test rápidos / FIA",
+   "crear": true
+  },
+  {
+   "hoja": "CONTORL CHEM 8",
+   "nombre": "CONTROL CHEM 8+",
+   "categoria": "Electrolitos e ISE",
+   "crear": true
+  },
+  {
+   "hoja": "CALDO MUELLER HINTON",
+   "nombre": "CALDO MUELLER HINTON",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "MEDIO UREA",
+   "nombre": "MEDIO UREA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CONTROL SERONORM N",
+   "nombre": "CONTROL SERONORM N",
+   "categoria": "Reactivos bioquímica",
+   "crear": true
+  },
+  {
+   "hoja": "CONTROL SERONORM P",
+   "nombre": "CONTROL SERONORM P",
+   "categoria": "Reactivos bioquímica",
+   "crear": true
+  },
+  {
+   "hoja": "CONTROL SERONORM U1",
+   "nombre": "CONTROL SERONORM ORINA U1",
+   "categoria": "Reactivos bioquímica",
+   "crear": true
+  },
+  {
+   "hoja": "CONTROL SERONORM U2",
+   "nombre": "CONTROL SERONORM ORINA U2",
+   "categoria": "Reactivos bioquímica",
+   "crear": true
+  },
+  {
+   "hoja": "GLOBULOS ROJOS",
+   "nombre": "GLÓBULOS ROJOS A1 Y B (CLASIFICACIÓN ABO)",
+   "categoria": "Hematología",
+   "crear": true
+  },
+  {
+   "hoja": "MULTISENSIDISCOS",
+   "nombre": null,
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": false
+  },
+  {
+   "hoja": "AMIKACINA",
+   "nombre": "SENSIDISCO AMIKACINA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CEFTAZIDIMA",
+   "nombre": "SENSIDISCO CEFTAZIDIMA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CEFEPIME",
+   "nombre": "SENSIDISCO CEFEPIME",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CEFOTAXIMA",
+   "nombre": "SENSIDISCO CEFOTAXIMA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CLINDAMICINA",
+   "nombre": "SENSIDISCO CLINDAMICINA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CEFECPIME",
+   "nombre": null,
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": false
+  },
+  {
+   "hoja": "PEMNICILINA G",
+   "nombre": "SENSIDISCO PENICILINA G",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "NOVOBIOCICINA",
+   "nombre": "SENSIDISCO NOVOBIOCINA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "OXIDASA",
+   "nombre": "DISCO OXIDASA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "BACITRACINA",
+   "nombre": "SENSIDISCO BACITRACINA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "AMPICILINA",
+   "nombre": "SENSIDISCO AMPICILINA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CIPROFLOXACINO",
+   "nombre": "SENSIDISCO CIPROFLOXACINO",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CEFADROXILO",
+   "nombre": "SENSIDISCO CEFADROXILO",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CEFUROXIMA",
+   "nombre": "SENSIDISCO CEFUROXIMA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "ERITROMICINA",
+   "nombre": "SENSIDISCO ERITROMICINA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "VANCOMICINA",
+   "nombre": "SENSIDISCO VANCOMICINA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "CEPAS ATCC SALMONELLA SHIGELLA",
+   "nombre": "CEPAS ATCC SALMONELLA / SHIGELLA",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  },
+  {
+   "hoja": "TEST RAPIDO HANTAVIRUS",
+   "nombre": "TEST RÁPIDO HANTAVIRUS",
+   "categoria": "Test rápidos / FIA",
+   "crear": true
+  },
+  {
+   "hoja": "PEEC",
+   "nombre": null,
+   "categoria": "Otros",
+   "crear": false
+  },
+  {
+   "hoja": "REACTIVO KOVAK",
+   "nombre": "REACTIVO DE KOVACS",
+   "categoria": "Microbiología y medios de cultivo",
+   "crear": true
+  }
+ ],
+ "correcciones_lotes": [
+  {
+   "fila": 128,
+   "insumo": "TUBO AMARILLO 3.5",
+   "lote": "20250916",
+   "vencimiento": "2027-09-15",
+   "nota": "Fecha «15-19-2027» no existe; se usa la del mismo lote en la fila 8"
+  },
+  {
+   "fila": 125,
+   "insumo": "TUBO AMARILLO 3.5",
+   "lote": "20260206",
+   "nuevo_lote": "20260206-B",
+   "nota": "Mismo lote con dos vencimientos distintos (filas 10 y 125)"
+  },
+  {
+   "fila": 134,
+   "insumo": "TEST RAPIDO H. PYLORI",
+   "lote": "ATHPG25100028",
+   "vencimiento": "2027-09-01",
+   "nota": "Mismo lote con dos fechas; se usa la más próxima"
+  },
+  {
+   "fila": 154,
+   "insumo": "DETERGENTE ACIDO",
+   "lote": "251120",
+   "vencimiento": "2027-11-30",
+   "nota": "Fecha «31-11-2027» no existe"
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "categorias": [
+  {
+   "id": 1,
+   "nombre": "Tubos y toma de muestra"
+  },
+  {
+   "id": 2,
+   "nombre": "Reactivos bioquímica"
+  },
+  {
+   "id": 3,
+   "nombre": "Hematología"
+  },
+  {
+   "id": 4,
+   "nombre": "Microbiología y medios de cultivo"
+  },
+  {
+   "id": 5,
+   "nombre": "Test rápidos / FIA"
+  },
+  {
+   "id": 6,
+   "nombre": "Electrolitos e ISE"
+  },
+  {
+   "id": 7,
+   "nombre": "Material desechable"
+  },
+  {
+   "id": 8,
+   "nombre": "Otros"
+  }
+ ],
+ "destinatarios": [
+  {
+   "id": 1,
+   "nombre": "Toma de muestras",
+   "tipo": "servicio",
+   "activo": true
+  },
+  {
+   "id": 2,
+   "nombre": "Urgencia",
+   "tipo": "servicio",
+   "activo": true
+  },
+  {
+   "id": 3,
+   "nombre": "Hospitalizados",
+   "tipo": "servicio",
+   "activo": true
+  },
+  {
+   "id": 4,
+   "nombre": "Hematología",
+   "tipo": "servicio",
+   "activo": true
+  },
+  {
+   "id": 5,
+   "nombre": "Bioquímica",
+   "tipo": "servicio",
+   "activo": true
+  },
+  {
+   "id": 6,
+   "nombre": "Microbiología",
+   "tipo": "servicio",
+   "activo": true
+  },
+  {
+   "id": 7,
+   "nombre": "Inmunología",
+   "tipo": "servicio",
+   "activo": true
+  }
+ ],
+ "ocs": [],
+ "ocItems": [],
+ "insumos": [
+  {
+   "id": "00000000-0000-4000-8000-000000000001",
+   "codigo": "INS-001",
+   "nombre": "TUBO LILA 2 ML (EDTA)",
+   "nombre_excel": null,
+   "categoria_id": 1,
+   "unidad": "unid.",
+   "stock_minimo": 100,
+   "requiere_frio": false,
+   "precio_unitario": 89,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000002",
+   "codigo": "INS-002",
+   "nombre": "TUBO CELESTE 2 ML (CITRATO)",
+   "nombre_excel": null,
+   "categoria_id": 1,
+   "unidad": "unid.",
+   "stock_minimo": 100,
+   "requiere_frio": false,
+   "precio_unitario": 90,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000003",
+   "codigo": "INS-003",
+   "nombre": "TUBO AMARILLO 3,5 ML (GEL SEPARADOR)",
+   "nombre_excel": null,
+   "categoria_id": 1,
+   "unidad": "unid.",
+   "stock_minimo": 100,
+   "requiere_frio": false,
+   "precio_unitario": 125,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000004",
+   "codigo": "INS-004",
+   "nombre": "AGUJA CON VISOR 21G X 1 1/2",
+   "nombre_excel": null,
+   "categoria_id": 1,
+   "unidad": "unid.",
+   "stock_minimo": 100,
+   "requiere_frio": false,
+   "precio_unitario": null,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000005",
+   "codigo": "INS-005",
+   "nombre": "REACTIVO CREATININA (CREA)",
+   "nombre_excel": null,
+   "categoria_id": 2,
+   "unidad": "frasco",
+   "stock_minimo": 1,
+   "requiere_frio": true,
+   "precio_unitario": null,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000006",
+   "codigo": "INS-006",
+   "nombre": "REACTIVO GLUCOSA (GLU)",
+   "nombre_excel": null,
+   "categoria_id": 2,
+   "unidad": "frasco",
+   "stock_minimo": 1,
+   "requiere_frio": true,
+   "precio_unitario": null,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000007",
+   "codigo": "INS-007",
+   "nombre": "M-53 LYSE",
+   "nombre_excel": null,
+   "categoria_id": 3,
+   "unidad": "frasco",
+   "stock_minimo": 1,
+   "requiere_frio": false,
+   "precio_unitario": null,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000008",
+   "codigo": "INS-008",
+   "nombre": "AGAR MACCONKEY",
+   "nombre_excel": null,
+   "categoria_id": 4,
+   "unidad": "paquete",
+   "stock_minimo": 1,
+   "requiere_frio": true,
+   "precio_unitario": 15000,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000009",
+   "codigo": "INS-009",
+   "nombre": "TEST RÁPIDO EMBARAZO (HCG)",
+   "nombre_excel": null,
+   "categoria_id": 5,
+   "unidad": "caja",
+   "stock_minimo": 1,
+   "requiere_frio": false,
+   "precio_unitario": 12000,
+   "activo": true
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000010",
+   "codigo": "INS-010",
+   "nombre": "ELECTRODO SODIO (NA+)",
+   "nombre_excel": null,
+   "categoria_id": 6,
+   "unidad": "unid.",
+   "stock_minimo": 100,
+   "requiere_frio": false,
+   "precio_unitario": null,
+   "activo": true
+  }
+ ],
+ "lotes": [
+  {
+   "id": "10000000-0000-4000-8000-000000000001",
+   "insumo_id": "00000000-0000-4000-8000-000000000001",
+   "lote": "EJ-L01",
+   "vencimiento": "2027-03-31"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000002",
+   "insumo_id": "00000000-0000-4000-8000-000000000001",
+   "lote": "EJ-L02",
+   "vencimiento": "2028-06-30"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000003",
+   "insumo_id": "00000000-0000-4000-8000-000000000002",
+   "lote": "EJ-C01",
+   "vencimiento": "2027-10-31"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000004",
+   "insumo_id": "00000000-0000-4000-8000-000000000003",
+   "lote": "EJ-A01",
+   "vencimiento": "2027-01-15"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000005",
+   "insumo_id": "00000000-0000-4000-8000-000000000003",
+   "lote": "EJ-A02",
+   "vencimiento": "2028-09-30"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000006",
+   "insumo_id": "00000000-0000-4000-8000-000000000004",
+   "lote": "EJ-G01",
+   "vencimiento": "2029-06-30"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000007",
+   "insumo_id": "00000000-0000-4000-8000-000000000005",
+   "lote": "EJ-R01",
+   "vencimiento": "2027-08-31"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000008",
+   "insumo_id": "00000000-0000-4000-8000-000000000006",
+   "lote": "EJ-R02",
+   "vencimiento": "2026-12-01"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000009",
+   "insumo_id": "00000000-0000-4000-8000-000000000006",
+   "lote": "EJ-R03",
+   "vencimiento": "2027-11-30"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000010",
+   "insumo_id": "00000000-0000-4000-8000-000000000007",
+   "lote": "EJ-H01",
+   "vencimiento": "2028-01-31"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000011",
+   "insumo_id": "00000000-0000-4000-8000-000000000008",
+   "lote": "EJ-M01",
+   "vencimiento": "2027-02-10"
+  },
+  {
+   "id": "10000000-0000-4000-8000-000000000012",
+   "insumo_id": "00000000-0000-4000-8000-000000000009",
+   "lote": "EJ-F01",
+   "vencimiento": "2027-09-30"
+  }
+ ],
+ "movimientos": [
+  {
+   "id": 1,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000001",
+   "cantidad": 800,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 2,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000002",
+   "cantidad": 1500,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 3,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000003",
+   "cantidad": 400,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 4,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000004",
+   "cantidad": 300,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 5,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000005",
+   "cantidad": 2000,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 6,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000006",
+   "cantidad": 120,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 7,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000007",
+   "cantidad": 4,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 8,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000008",
+   "cantidad": 1,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 9,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000009",
+   "cantidad": 3,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 10,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000010",
+   "cantidad": 2,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 11,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000011",
+   "cantidad": 4,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  },
+  {
+   "id": 12,
+   "tipo": "saldo_inicial",
+   "lote_id": "10000000-0000-4000-8000-000000000012",
+   "cantidad": 3,
+   "usuario_id": null,
+   "destinatario_id": null,
+   "comprobante": null,
+   "oc_id": null,
+   "proveedor": null,
+   "motivo": "Saldo inicial de ejemplo",
+   "origen_id": null,
+   "creado_en": "2026-01-01T12:00:00Z"
+  }
+ ]
+}
