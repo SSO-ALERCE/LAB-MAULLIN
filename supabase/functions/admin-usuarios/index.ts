@@ -12,6 +12,18 @@ const cors = {
 };
 const resp = (cuerpo: unknown, estado = 200) => new Response(JSON.stringify(cuerpo), { status: estado, headers: { ...cors, 'Content-Type': 'application/json' } });
 
+/** Clave de servicio que Supabase entrega a la función: la clásica (service_role) o la nueva «secret» (sb_secret_…). */
+function claveServicio(): string {
+  const clasica = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
+  if (clasica) return clasica;
+  try {
+    const nuevas = JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS') ?? '{}') as Record<string, string>;
+    const clave = nuevas.default ?? Object.values(nuevas)[0];
+    if (clave) return clave;
+  } catch { /* sigue abajo */ }
+  throw new Error('La función no recibió la clave de servicio de Supabase.');
+}
+
 /** Contraseña temporal aleatoria (sin caracteres confusos como 0/O o 1/l). */
 function claveTemporal() {
   const c = 'abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -25,7 +37,7 @@ Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return resp('ok');
   try {
     const url = Deno.env.get('SUPABASE_URL')!;
-    const servicio = createClient(url, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, { auth: { persistSession: false } });
+    const servicio = createClient(url, claveServicio(), { auth: { persistSession: false } });
 
     // 1. ¿Quién llama? Se valida su sesión y que sea Administrador activo.
     const token = (req.headers.get('Authorization') ?? '').replace('Bearer ', '');
